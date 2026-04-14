@@ -1,0 +1,53 @@
+body {
+      background: linear-gradient(135deg, #f8f9fa, #e3f2fd);
+      font-family: Arial, sans-serif;
+    }
+
+    h2 {
+      font-weight: bold;
+      color: #333;
+    }
+
+    .card {
+      border: none;
+      border-radius: 15px;
+      transition: 0.3s;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      border-radius: 15px;
+      height: 180px;
+      object-fit: contain;
+    }
+
+    .btn-success {
+      border-radius: 20px;
+      width: 100%;
+    }
+
+    .btn-success:hover {
+      background-color: #28a745cc;
+    }
+
+    #cartList {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      list-style: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    #cartList li {
+      padding: 8px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    #cartList li:last-child {
+      border-bottom: none;
+    }
